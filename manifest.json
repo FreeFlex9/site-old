@@ -1,0 +1,23 @@
+{
+  "name": "FreeFlex",
+  "short_name": "FreeFlex",
+  "start_url": "index.php",
+  "display": "standalone",
+  "background_color": "#f0f2f5",
+  "theme_color": "#358c9c",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "uploads/freeflex.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "uploads/freeflex.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
