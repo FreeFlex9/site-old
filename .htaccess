@@ -1,0 +1,11 @@
+# Aumentar limites de upload de arquivos
+php_value upload_max_filesize 32M
+php_value post_max_size 48M
+php_value max_file_uploads 20
+php_value max_execution_time 300
+php_value max_input_time 300
+php_value memory_limit 256M
+
+# Habilitar exibição de erros (desabilitar em produção)
+# php_flag display_errors On
+# php_flag display_startup_errors On

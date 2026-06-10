@@ -1,0 +1,33 @@
+; =============================================================================
+; FreeFlex – exemplo de limites PHP para uploads (copiar trecho ao servidor)
+; =============================================================================
+;
+; ONDE APLICAR (depende do hospedeiro):
+;
+; 1) Apache + mod_php com AllowOverride: já existe [.htaccess] na raiz do site.
+;    Se php_value não for permitido, use .user.ini (item 2) ou painel do host.
+;
+; 2) Hospedagem compartilhada: crie um arquivo .user.ini na MESMA pasta dos .php
+;    públicos (ex.: public_html), com as linhas abaixo SEM o ; no início.
+;
+; 3) PHP-FPM / Nginx: edite o php.ini do pool ou o php.ini global e reinicie PHP-FPM.
+;    Caminhos comuns (Linux): /etc/php/8.x/fpm/php.ini
+;
+; REGRA: post_max_size deve ser >= upload_max_filesize (margem p/ vários campos).
+;
+; -----------------------------------------------------------------------------
+; Descomente ao copiar para .user.ini ou mesclar no php.ini:
+; -----------------------------------------------------------------------------
+
+;upload_max_filesize = 32M
+;post_max_size = 48M
+;max_file_uploads = 30
+;max_execution_time = 300
+;max_input_time = 300
+;memory_limit = 256M
+
+; -----------------------------------------------------------------------------
+; Verificar valores ativos (criar um info.php TEMPORÁRIO em homologação):
+;   <?php phpinfo();
+; Apagar o arquivo após conferir.
+; -----------------------------------------------------------------------------
