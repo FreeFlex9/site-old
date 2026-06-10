@@ -270,7 +270,7 @@
     }
     .step-card p {
         font-size: 0.95rem;
-        color: #555;
+        color: #555; 
     }
 
     /* Call to Action (CTA) */
